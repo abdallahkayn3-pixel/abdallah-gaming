@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdallah Gaming - Resident Evil Hub</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #0a0a0a; 
+            color: #e0e0e0; 
+            margin: 0; 
+            padding: 0; 
+        }
+        header { 
+            background: linear-gradient(to bottom, #4a0000, #000000); 
+            padding: 40px 20px; 
+            text-align: center; 
+            border-bottom: 2px solid #8b0000;
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 3em; 
+            color: #ffffff;
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 5px #ff0000;
+        }
+        header p {
+            color: #aaaaaa;
+            font-size: 1.2em;
+        }
+        nav { 
+            display: flex; 
+            justify-content: center; 
+            gap: 30px; 
+            padding: 15px; 
+            background: #111; 
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+        }
+        nav a { 
+            color: #fff; 
+            text-decoration: none; 
+            font-weight: bold; 
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        nav a:hover { 
+            color: #ff4c4c; 
+        }
+        .container { 
+            padding: 40px 20px; 
+            max-width: 1100px; 
+            margin: auto; 
+        }
+        .section-title {
+            text-align: center;
+            color: #ff4c4c;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+        .re-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 25px; 
+        }
+        .re-card { 
+            background: #1a1a1a; 
+            border: 1px solid #333; 
+            padding: 20px; 
+            border-radius: 8px; 
+            text-align: center; 
+            transition: transform 0.3s, border-color 0.3s; 
+        }
+        .re-card:hover { 
+            transform: translateY(-10px); 
+            border-color: #8b0000; 
+            box-shadow: 0 10px 20px rgba(139, 0, 0, 0.2);
+        }
+        .re-card h3 { 
+            color: #ffffff; 
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+        .re-card p {
+            color: #bbbbbb;
+            line-height: 1.6;
+        }
+        footer { 
+            text-align: center; 
+            padding: 40px 20px; 
+            background: #050505; 
+            border-top: 2px solid #8b0000; 
+        }
+        .social-btn { 
+            display: inline-block; 
+            margin: 10px; 
+            padding: 12px 25px; 
+            background: #222; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: bold;
+            transition: background 0.3s;
+            border: 1px solid #444;
+        }
+        .social-btn:hover { 
+            background: #8b0000; 
+            border-color: #ff4c4c;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Abdallah Gaming</h1>
+        <p>The Ultimate Resident Evil Database</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#franchise">The Franchise</a>
+        <a href="#media">Walkthroughs</a>
+    </nav>
+
+    <div class="container">
+        <section id="home">
+            <h2 class="section-title">Enter the Survival Horror</h2>
+            <p style="text-align: center; font-size: 1.2em; max-width: 800px; margin: 0 auto 40px auto; color: #ccc;">
+                Welcome to Abdallah Gaming. This is your ultimate hub for everything related to the Resident Evil universe. From puzzle solutions and lore discussions to full gameplay walkthroughs.
+            </p>
+        </section>
+
+        <section id="franchise">
+            <h2 class="section-title">The Games</h2>
+            <div class="re-grid">
+                <div class="re-card">
+                    <h3>Resident Evil 1, 2 & 3</h3>
+                    <p>The origins of the nightmare. Explore the Spencer Mansion and survive the devastating T-Virus outbreak that destroyed Raccoon City.</p>
+                </div>
+                <div class="re-card">
+                    <h3>Resident Evil 4</h3>
+                    <p>Follow Leon S. Kennedy to a rural village in Europe. A legendary masterpiece that redefined action, horror, and tactical combat.</p>
+                </div>
+                <div class="re-card">
+                    <h3>Resident Evil 7 & Village</h3>
+                    <p>Experience true terror in first-person. Uncover the dark secrets of the Baker family and survive the chilling Lycan attacks.</p>
+                </div>
+                <div class="re-card">
+                    <h3>Resident Evil 9 & Beyond</h3>
+                    <p>Stay updated with the latest news, leaks, and theories regarding the next highly anticipated chapters of the series.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer id="media">
+        <h2>Follow Abdallah_Gaming</h2>
+        <p>Don't miss the latest walkthroughs and gaming content!</p>
+        <a href="#" class="social-btn">YouTube Channel</a>
+        <a href="#" class="social-btn">TikTok</a>
+        <p style="margin-top: 30px; color: #555;">&copy; 2026 Abdallah Gaming. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
